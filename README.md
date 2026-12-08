@@ -28,7 +28,7 @@ The design follows a dark glassmorphism style with translucent glass panels, cya
 | **Hero** | Portrait, typing animation of my roles, and quick stats |
 | **About** | Short professional summary and key facts |
 | **Technical skills** | Backend, frontend, and additional skills with animated bars |
-| **Featured projects** | e-Lab Komputer and e-Absensi Madrasah, with features, tech stack, and project size |
+| **Featured projects** | e-Lab Komputer, e-Absensi Madrasah, and KelasKita in a three-card row, with features, tech stack, and project size |
 | **Licenses & certifications** | 11 certifications with category filter |
 | **Services** | Web development, GenAI integration, ICT mentoring |
 | **Work process** | Discover, design, build, test, launch |
@@ -36,10 +36,11 @@ The design follows a dark glassmorphism style with translucent glass panels, cya
 
 ## Featured projects
 
-Both are full-stack applications I designed, built, and delivered for Madrasah Sains Qur'an Ar-Ridwan, using PHP 8.2, CodeIgniter 4, and MySQL / MariaDB.
+All three are full-stack applications built with PHP 8.2, CodeIgniter 4, and MySQL / MariaDB. e-Lab Komputer and e-Absensi Madrasah were delivered for Madrasah Sains Qur'an Ar-Ridwan.
 
 - **e-Lab Komputer**: computer lab reservation and management system with automatic availability checks, inventory with Excel import, class and account blocking, and official A4 reports with QR-code signatures.
 - **e-Absensi Madrasah**: teacher and class attendance system with automatic teaching-hour (JTM) calculation, configurable late fines, monthly scheduling with conflict detection, and official A4 recaps with QR-code signatures.
+- **KelasKita**: multi-institution e-learning and computer-based testing (CBT) platform with learning rooms, quizzes, question banks, proctored exams with anti-cheating checks, item analysis, grade recaps, printable exam documents, and PWA push notifications.
 
 ## Features
 
